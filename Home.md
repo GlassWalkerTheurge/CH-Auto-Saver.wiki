@@ -1,6 +1,6 @@
 # Welcome to the CH-Auto-Saver wiki!
 
-## Instructions
+## Installation Instructions
 1. Install AutoHotKey from here [AutoHotKey.com](https://autohotkey.com/)
 2. For best results create a Sub Directory for the files to be saved
 *if you wanted to have your saves to be placed in the downloads directory
@@ -22,7 +22,7 @@ Periodically hit the save button as your are playing.  Current recommendation is
 
 If the script is not running, you will not get the save feature.  So if you restart windows, you must reload the script by double clicking on it.  If you click the save button in ClickerHeroes and do not get a notification that the file has been saved, you should run the script.
 
-To load the save
+## To Restore a saved file
 1. Double click on the "a" icon
 2. From the file list select the save you wish to use by double clicking on it.  (That save has now been copied to the clipboard).
 3. On the ClickerHeroes website click the wrench icon
