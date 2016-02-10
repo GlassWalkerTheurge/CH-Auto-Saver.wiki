@@ -20,6 +20,18 @@ You should now have a message stating that the file has been saved.  You can now
 
 Periodically hit the save button as your are playing.  Current recommendation is at least once per ascension.
 
+If the script is not running, you will not get the save feature.  So if you restart windows, you must reload the script by double clicking on it.  If you click the save button in ClickerHeroes and do not get a notification that the file has been saved, you should run the script.
+
+To load the save
+1. Double click on the "a" icon
+2. From the file list select the save you wish to use by double clicking on it.  (That save has now been copied to the clipboard).
+3. On the ClickerHeroes website click the wrench icon
+4. On the ClickerHeroes website click the import icon
+5. Right click on the new window and select paste
+6. Click the import button.
+
+You have now restored a previous save.
+
 ## The Following are possible features to add:
 1. add total clicks? totalClicks
 2. have 4 "modes" to listview Idle | Hybrid | Active | Brief
