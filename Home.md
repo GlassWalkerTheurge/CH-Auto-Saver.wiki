@@ -21,9 +21,9 @@ You should now have a message stating that the file has been saved.  You can now
 Periodically hit the save button as your are playing.  Current recommendation is at least once per ascension.
 
 ## The Following are possible features to add:
-; add total clicks? totalClicks
-; have 4 "modes" to listview Idle | Hybrid | Active | Brief
-; --Idle would be current display {Filename|   HZE   |Immortal Damage|  Solomon  |  Morgulis  | Mercenary |Rubies}
-; --Hybrid would display {Filename|   HZE   |Immortal Damage|  Solomon  |  Juggernaut  | Morgulis |Rubies}
-; --Active would display {Filename|   HZE   |Immortal Damage|  Solomon  |  Juggernaut  | Fragsworth |Rubies}
-; --Brief would display {Filename|   HZE   |Immortal Damage|Rubies}
+1. add total clicks? totalClicks
+2. have 4 "modes" to listview Idle | Hybrid | Active | Brief
+3. Idle would be current display {Filename|   HZE   |Immortal Damage|  Solomon  |  Morgulis  | Mercenary |Rubies}
+4. Hybrid would display {Filename|   HZE   |Immortal Damage|  Solomon  |  Juggernaut  | Morgulis |Rubies}
+5. Active would display {Filename|   HZE   |Immortal Damage|  Solomon  |  Juggernaut  | Fragsworth |Rubies}
+6. Brief would display {Filename|   HZE   |Immortal Damage|Rubies}
